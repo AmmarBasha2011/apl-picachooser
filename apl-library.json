@@ -1,0 +1,20 @@
+{
+  "name": "picachooser",
+  "package": "picachooser",
+  "version": "1.0.0",
+  "title": "مكتبة picachooser — مكتبة picachooser للغة APL للغة APL",
+  "description": "مكتبة picachooser للغة APL. كلمات عربية للغة APL تلف حزمة picachooser.",
+  "entry": "picachooser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "picachooser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "picachooser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-picachooser"
+}
